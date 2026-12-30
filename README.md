@@ -8,6 +8,17 @@ Panaroo builds and cleans pangenome graphs from annotated bacterial genomes.
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**Panaroo 1.8.1** includes 14 upstream console commands. Select a command by name after the launcher.
+
+- **Inputs and graphs** include `run_prokka`, `panaroo`, `panaroo-merge` and `panaroo-integrate`.
+- **Quality and comparisons** include `panaroo-qc`, `panaroo-plot-abundance`, `panaroo-spydrpick`, `panaroo-img` and `panaroo-fmg`.
+- **Genes and alignments** include `panaroo-msa`, `panaroo-gene-neighbourhood`, `panaroo-filter-pa`, `panaroo-generate-gffs` and `panaroo-extract-gene`.
+- **Companion programs** include `prokka`, `prodigal`, `mash`, `cd-hit`, `mafft`, `muscle` and `famsa`. SignalP and RNAmmer are separate.
+
+The package also exposes the upstream conversion script as `panaroo-convert-bakta-to-prokka-gff`. The Prokka database is already indexed. `panaroo-mash-resources` imports an optional local sketch offline. Use QC output paths without spaces or shell metacharacters. Cytoscape is separate.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
