@@ -2,9 +2,14 @@
 
 Panaroo builds and cleans pangenome graphs from annotated bacterial genomes.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+Panaroo is developed by the [Panaroo project](https://gtonkinhill.github.io/panaroo/). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `panaroo` · `1.8.1-r1` · [Upstream](https://gtonkinhill.github.io/panaroo/) · [TAFFISH Hub](https://taffish.github.io/en/apps/panaroo/1.8.1-r1/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `panaroo` · `1.8.1-r1`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/panaroo/1.8.1-r1/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/panaroo) and [GHCR](https://github.com/taffish/panaroo/pkgs/container/panaroo).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
