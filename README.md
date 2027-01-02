@@ -8,7 +8,7 @@ Panaroo is developed by the [Panaroo project](https://gtonkinhill.github.io/pana
 
 **TAFFISH Tool** · `panaroo` · `1.8.1-r1`
 
-📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/panaroo/1.8.1-r1/).\
+📖 **Usage guide** — See how to install and use this version on [TAFFISH Hub](https://taffish.github.io/en/apps/panaroo/1.8.1-r1/).\
 📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/panaroo) and [GHCR](https://github.com/taffish/panaroo/pkgs/container/panaroo).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
